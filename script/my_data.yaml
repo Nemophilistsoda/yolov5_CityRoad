@@ -1,0 +1,14 @@
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: F:/Download/yolov5-6.0/data/organized  # 数据集根目录
+train: images/train  # 训练集图片目录
+val: images/val     # 验证集图片目录
+test: images/test   # 测试集图片目录（可选）
+
+# 类别数量
+nc: 11  # number of classes
+
+# 类别名称
+names: ['turn_left', 'turn_right', 'people', 'crossing', 'cancel_10',
+        'limit_10', 'paper_greend', 'traffic cone', 'uphill_slope',
+        'paper_red', 'danger']  # class names
